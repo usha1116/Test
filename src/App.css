@@ -1,0 +1,36 @@
+.loginContainer{
+    
+}
+
+.loginImage{
+    width: 624.38px;
+    height: 936px;
+    float: left;
+    border-radius: 0px 22.5px 22.5px 0px;
+}
+
+
+.loginEmail{
+    margin-top: 20px;
+    margin-left: 650px;
+    padding: x;
+    
+}
+
+.loginlabel{
+width: 115.88px;
+height: 48px;
+left: -9px;
+}
+
+.blogSubscribe{
+  justify-content: center;
+  
+}
+
+.blogPostCard{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  /* grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); */
+  gap: 0.5px;
+}
